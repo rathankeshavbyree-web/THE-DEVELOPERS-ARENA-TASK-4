@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | VRBAV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- The contact page has its own loader and layout shell for a smooth experience -->
+  <div class="page-loader" id="pageLoader"></div>
+  <div class="page-shell" id="pageShell">
+    <div class="progress-wrap">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <header class="navbar" id="navbar">
+      <a href="index.html" class="logo">VRBAV</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle">☰</button>
+    </header>
+
+    <main>
+      <section class="page-hero reveal">
+        <span class="eyebrow">Contact</span>
+        <h2>Get in touch with VRBAV.</h2>
+        <p>Share your requirements, ask for help, or request project guidance. I’m ready to support your ideas with clear technical advice.</p>
+      </section>
+
+      <!-- Contact information and message form are placed side by side on larger screens -->
+      <section class="section contact-grid reveal">
+        <div class="contact-card glass-card">
+          <h3>Contact Info</h3>
+          <p><strong>Name:</strong> BYREE RATHAN KESHAV</p>
+          <p><strong>Email:</strong> <a href="mailto:RATHANKESHAVBYREE@GMAIL.COM">RATHANKESHAVBYREE@GMAIL.COM</a></p>
+          <p><strong>Phone:</strong> <a href="tel:+919441973321">+91 9441973321</a></p>
+          <p>Reach out for consultations, debugging help, and development collaboration.</p>
+        </div>
+        <form class="contact-form glass-card" id="contactForm" novalidate>
+          <h3>Send a message</h3>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Your email" required />
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me what you need" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-message" id="formMessage"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <p>Built by VRBAV</p>
+        <small>© 2026 BYREE RATHAN KESHAV. All rights reserved.</small>
+      </div>
+      <div class="social-links">
+        <a href="https://x.com/Rathankeshav_13" aria-label="Twitter" target="_blank" rel="noreferrer">Twitter</a>
+        <a href="https://www.linkedin.com/in/rathan-keshav-byree/" aria-label="LinkedIn" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://github.com/rathankeshavbyree-web" aria-label="GitHub" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop">↑</button>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

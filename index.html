@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VRBAV | Professional Tech Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Loading screen shown while the site prepares the intro and main page -->
+  <div class="page-loader" id="pageLoader">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Animated intro screen with headline and typing caption -->
+  <div class="intro-screen" id="introScreen">
+    <div class="intro-bg"></div>
+    <div class="intro-particles" aria-hidden="true"></div>
+    <div class="intro-content">
+      <h1>VRBAV</h1>
+      <p class="intro-caption">Building Digital Solutions | Solving Tech Doubts | Creating Experiences</p>
+      <div class="typing-line"></div>
+    </div>
+  </div>
+
+  <!-- Main website content and navigation appear after the intro finishes -->
+  <div class="page-shell" id="pageShell">
+    <div class="progress-wrap">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <header class="navbar" id="navbar">
+      <a href="index.html" class="logo">VRBAV</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle">☰</button>
+    </header>
+
+    <main>
+      <section class="hero-section" id="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">Digital service studio</span>
+          <h1 class="hero-title">VRBAV</h1>
+          <h2>Professional Tech Services &amp; Solutions</h2>
+          <p class="hero-caption">Helping you solve coding problems and build powerful applications with futuristic design, smooth UX, and reliable support.</p>
+          <div class="hero-buttons">
+            <a href="services.html" class="btn btn-primary">Explore Services</a>
+            <a href="#projects" class="btn btn-secondary">View Projects</a>
+          </div>
+        </div>
+        <div class="hero-visual glass-card">
+          <div class="visual-ring"></div>
+          <div class="visual-copy">
+            <span>Future-ready solutions</span>
+            <strong>Code. Consult. Create.</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-preview reveal" id="aboutPreview">
+        <div class="section-header">
+          <span>About Me</span>
+          <h3>Crafting web applications and solving technical challenges.</h3>
+        </div>
+        <p>I am BYREE RATHAN KESHAV, a developer passionate about building web applications and solving technical challenges. I help startups, creators, and learners turn ideas into responsive, polished, and scalable digital experiences.</p>
+      </section>
+
+      <section class="section services-preview reveal" id="servicesPreview">
+        <div class="section-header">
+          <span>Core Services</span>
+          <h3>Support across the web development stack.</h3>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-icon">🐙</div>
+            <h4>GitHub Doubts</h4>
+            <p>Resolve Git issues, workflows, repositories, pull requests, and collaboration best practices.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">🌐</div>
+            <h4>HTML Doubts</h4>
+            <p>Semantic markup, accessibility, structure, forms, and responsive layout guidance.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">🎨</div>
+            <h4>CSS Doubts</h4>
+            <p>Styling, animations, glassmorphism, flexbox, grid, and cross-browser UI polish.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">⚡</div>
+            <h4>JavaScript Doubts</h4>
+            <p>Logic, DOM, events, asynchronous code, functions, and modern ES standards.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">🟢</div>
+            <h4>Node.js Doubts</h4>
+            <p>Server-side JavaScript, Express, APIs, packages, and deployment support.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">⚛️</div>
+            <h4>React Doubts</h4>
+            <p>Components, hooks, state, props, routing, and frontend architecture tips.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">🗄️</div>
+            <h4>Database Help</h4>
+            <p>SQL and MongoDB guidance for schemas, queries, and data modeling.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">🔗</div>
+            <h4>API Integration</h4>
+            <p>Connect services, consume endpoints, authenticate, and build reliable integrations.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">🐞</div>
+            <h4>Debugging Support</h4>
+            <p>Find bugs faster with debugging workflows, error tracking, and code review help.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon">🚀</div>
+            <h4>Project Guidance</h4>
+            <p>Roadmaps, technology choices, MVP planning, and launch-ready web development advice.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section projects-section reveal" id="projects">
+        <div class="section-header">
+          <span>Projects</span>
+          <h3>Selected work with modern UI and real functionality.</h3>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card" data-project="shophub">
+            <div class="project-thumb">
+              <img src="images/shophub.png" alt="ShopHub project screenshot" />
+            </div>
+            <h4>ShopHub</h4>
+          </article>
+          <article class="project-card" data-project="sreduTech">
+            <div class="project-thumb">
+              <img src="images/SREDUTECH.png" alt="SR EDUTECH project screenshot" />
+            </div>
+            <h4>SR EDUTECH</h4>
+          </article>
+          <article class="project-card" data-project="netflixClone">
+            <div class="project-thumb">
+              <img src="images/netflix-logo.png" alt="Netflix clone project screenshot" />
+            </div>
+            <h4>NETFLIX UI CLONE</h4>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <p>Built by VRBAV</p>
+        <small>© 2026 BYREE RATHAN KESHAV. All rights reserved.</small>
+      </div>
+      <div class="social-links">
+        <a href="https://x.com/Rathankeshav_13" aria-label="Twitter" target="_blank" rel="noreferrer">Twitter</a>
+        <a href="https://www.linkedin.com/in/rathan-keshav-byree/" aria-label="LinkedIn" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://github.com/rathankeshavbyree-web" aria-label="GitHub" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop">↑</button>
+  </div>
+
+  <div class="modal-overlay" id="projectModal" aria-hidden="true">
+    <div class="modal-content glass-card">
+      <button class="modal-close" id="modalClose">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
